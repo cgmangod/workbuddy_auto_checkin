@@ -53,12 +53,11 @@ jobs:
           WB_UID: ${{ secrets.WB_UID }}
           WB_DOMAIN: ${{ secrets.WB_DOMAIN }}
           WB_LABEL: chen_guo
-          # 账号 2（登台）：2026-12-16 11:10 本机切换到 chen_guo 后其 token 被服务端吊销（401），
-          # 暂停执行；重新登录登台并导出 token 后取消下面四行注释即可恢复：
-          # WB_ACCESS_TOKEN_2: ${{ secrets.WB_ACCESS_TOKEN_2 }}
-          # WB_UID_2: ${{ secrets.WB_UID_2 }}
-          # WB_DOMAIN_2: ${{ secrets.WB_DOMAIN_2 }}
-          # WB_LABEL_2: 登台
+          # 账号 2（登台）：2026-12-16 11:19 本机重新登录登台，已导出新 token 恢复双账号
+          WB_ACCESS_TOKEN_2: ${{ secrets.WB_ACCESS_TOKEN_2 }}
+          WB_UID_2: ${{ secrets.WB_UID_2 }}
+          WB_DOMAIN_2: ${{ secrets.WB_DOMAIN_2 }}
+          WB_LABEL_2: 登台
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           WB_ENDPOINT: https://www.workbuddy.cn
           WB_RESULT_FILE: ${{ runner.temp }}/wb_result.json
