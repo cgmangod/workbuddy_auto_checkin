@@ -48,17 +48,16 @@ jobs:
       - name: 执行签到与派猫猫
         id: run
         env:
-          # 账号 1（chen_guo）token 已失效且本机已无其登录态，暂停执行；
-          # 重新登录该账号并导出 token 后，取消下面三行注释即可恢复：
-          # WB_ACCESS_TOKEN: ${{ secrets.WB_ACCESS_TOKEN }}
-          # WB_UID: ${{ secrets.WB_UID }}
-          # WB_DOMAIN: ${{ secrets.WB_DOMAIN }}
-          # WB_LABEL: chen_guo
-          # —— 当前生效账号：本机 launchd 自动把当前登录账号同步到 *_2 变量 ——
+          # 账号 1：chen_guo（2026-12-16 11:10 在本机重新登录，token 有效期约至 2027-01-13）
+          WB_ACCESS_TOKEN: ${{ secrets.WB_ACCESS_TOKEN }}
+          WB_UID: ${{ secrets.WB_UID }}
+          WB_DOMAIN: ${{ secrets.WB_DOMAIN }}
+          WB_LABEL: chen_guo
+          # 账号 2：登台（2026-12-16 10:59 同步的登录态，token 约至 2027-01-13）
           WB_ACCESS_TOKEN_2: ${{ secrets.WB_ACCESS_TOKEN_2 }}
           WB_UID_2: ${{ secrets.WB_UID_2 }}
           WB_DOMAIN_2: ${{ secrets.WB_DOMAIN_2 }}
-          WB_LABEL_2: 当前账号
+          WB_LABEL_2: 登台
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           WB_ENDPOINT: https://www.workbuddy.cn
           WB_RESULT_FILE: ${{ runner.temp }}/wb_result.json
