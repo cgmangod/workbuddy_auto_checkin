@@ -54,11 +54,11 @@ jobs:
           # WB_UID: ${{ secrets.WB_UID }}
           # WB_DOMAIN: ${{ secrets.WB_DOMAIN }}
           # WB_LABEL: chen_guo
-          # —— 当前生效账号（登台，对应 *_2 变量）——
+          # —— 当前生效账号：本机 launchd 自动把当前登录账号同步到 *_2 变量 ——
           WB_ACCESS_TOKEN_2: ${{ secrets.WB_ACCESS_TOKEN_2 }}
           WB_UID_2: ${{ secrets.WB_UID_2 }}
           WB_DOMAIN_2: ${{ secrets.WB_DOMAIN_2 }}
-          WB_LABEL_2: 登台
+          WB_LABEL_2: 当前账号
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           WB_ENDPOINT: https://www.workbuddy.cn
           WB_RESULT_FILE: ${{ runner.temp }}/wb_result.json
