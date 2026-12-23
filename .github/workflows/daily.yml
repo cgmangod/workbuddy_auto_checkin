@@ -53,12 +53,11 @@ jobs:
           WB_UID: ${{ secrets.WB_UID }}
           WB_DOMAIN: ${{ secrets.WB_DOMAIN }}
           WB_LABEL: chen_guo
-          # 账号 2（登台）：2026-12-21 19:14 本机登录态刷新后其旧 token 失效（401），暂停；
-          # 重新登录登台并导出新 token 后取消下面四行注释即可恢复：
-          # WB_ACCESS_TOKEN_2: ${{ secrets.WB_ACCESS_TOKEN_2 }}
-          # WB_UID_2: ${{ secrets.WB_UID_2 }}
-          # WB_DOMAIN_2: ${{ secrets.WB_DOMAIN_2 }}
-          # WB_LABEL_2: 登台
+          # 账号 2：登台（2026-12-23 08:46 本机登录态刷新，token 有效期至 2027-01-20 08:46）
+          WB_ACCESS_TOKEN_2: ${{ secrets.WB_ACCESS_TOKEN_2 }}
+          WB_UID_2: ${{ secrets.WB_UID_2 }}
+          WB_DOMAIN_2: ${{ secrets.WB_DOMAIN_2 }}
+          WB_LABEL_2: 登台
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           WB_ENDPOINT: https://www.workbuddy.cn
           WB_RESULT_FILE: ${{ runner.temp }}/wb_result.json
